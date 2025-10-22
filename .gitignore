@@ -1,0 +1,18 @@
+# OAuth secrets and tokens
+credentials.json
+token.json
+
+# Virtual environments
+.venv/
+
+# Python cache and compiled artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environment overrides
+.env
+.env.*
+
+# Build or tooling outputs
+*.log
